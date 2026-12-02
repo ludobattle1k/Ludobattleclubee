@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ludo Battle Tournament</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;font-family:Arial,sans-serif;
+ background:linear-gradient(135deg,#21105c,#5224a8);
+ color:white;text-align:center;
+}
+header{padding:25px 10px;background:#160b3d}
+h1{color:#ffdb38;font-size:30px}
+.hero{padding:35px 15px}
+.card{
+ background:white;color:#222;
+ margin:15px auto;padding:22px;
+ border-radius:18px;max-width:420px;
+ box-shadow:0 5px 20px #0005;
+}
+.price{font-size:30px;color:#6a32c5;font-weight:bold}
+button{
+ background:#ffbd20;color:#26104d;
+ border:0;border-radius:12px;
+ padding:14px 25px;font-size:17px;
+ font-weight:bold;cursor:pointer;
+}
+input{
+ width:100%;padding:13px;margin:8px 0;
+ border:1px solid #ccc;border-radius:9px;
+ font-size:16px;
+}
+footer{padding:25px;color:#ddd}
+</style>
+</head>
+<body>
+<header>
+<h1>🎲 LUDO BATTLE 🎲</h1>
+<p>Welcome to Ludo Battle Tournament</p>
+</header>
+<section class="hero">
+<h2>🏆 Play & Win Big!</h2>
+<p>Join our exciting Ludo tournaments.</p>
+</section>
+<div class="card">
+<h2>🎮 Tournament Entry</h2>
+<p>Entry Fee</p>
+<div class="price">৳৫০</div>
+<p>Winner gets the full prize pool!</p>
+<button onclick="document.getElementById('join').scrollIntoView()">Join Tournament</button>
+</div>
+<div class="card" id="join">
+<h2>👤 Player Registration</h2>
+<input id="name" placeholder="Your Name">
+<input id="phone" placeholder="<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ludo Battle Tournament</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#10152d;color:white}
+header{background:linear-gradient(120deg,#ff512f,#dd2476);padding:28px 15px;text-align:center}
+header h1{font-size:32px;margin:5px}
+header p{margin:8px}
+main{max-width:600px;margin:20px auto;padding:15px}
+.card{background:#20294b;border-radius:16px;padding:20px;margin-bottom:18px;box-shadow:0 5px 18px #0005}
+h2{color:#ffd54a;margin-top:0}
+.info{display:flex;justify-content:space-between;border-bottom:1px solid #ffffff25;padding:12px 0}
+.price{color:#4cff9a;font-size:23px;font-weight:bold}
+button{border:0;border-radius:10px;padding:13px;font-size:16px;font-weight:bold;cursor:pointer}
+.join{background:#ffd43b;color:#222;width:100%}
+input,select{width:100%;padding:13px;margin:7px 0 14px;border-radius:9px;border:0;font-size:16px}
+.pay{background:#087e52;color:white;width:100%;margin:5px 0}
+.nagad{background:#ed174c;color:white;width:100%;margin:5px 0}
+.whatsapp{background:#20c968;color:white;width:100%}
+.small{color:#cbd2e8;font-size:13px;line-height:1.6}
+footer{text-align:center;color:#aab2d0;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>🎲 LUDO BATTLE</h1>
+<p>বাংলাদেশের মজার লুডু টুর্নামেন্ট</p>
+</header>
+
+<main>
+<div class="card">
+<h2>🏆 টুর্নামেন্ট তথ্য</h2>
+<div class="info"><span>এন্ট্রি ফি</s
